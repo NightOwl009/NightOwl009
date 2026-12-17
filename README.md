@@ -1,20 +1,53 @@
+<p align="center"><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="150px"></p>
+<h1 align="center">Hi 👋, I'm Manisha Dilshan [NightOwl009]</h1>
+<h3 align="center">AppSec Engineer | Cyber Security Researcher | Bug Bounty Hunter</h3>
+ 
+<p align="center"><em>
+  An <b>Application Security Engineer</b> from <b>Sri Lanka</b> 🇱🇰 with <b>4+ years</b> in AppSec, Product Security & Pentesting <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif?raw=true" width="30px"><br>
+  who hunts the bugs <b>scanners miss</b>: business logic flaws, broken access control and chained exploits.
+  </em>
+  <br><br>
+  <b>Motto: "Secure by design, not patched after the fact."</b> <img src="https://media.giphy.com/media/qjqUcgIyRjsl2/giphy.gif" width="50" />
+</p>
+ 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NightOwl009&label=Profile%20views&color=brightgreen&style=flat" />
+  <img src="https://img.shields.io/badge/Focus-Application%20Security-brightgreen" />
+  <img src="https://img.shields.io/badge/CVEs-2-red" />
+  <img src="https://img.shields.io/badge/Lives-Sri%20Lanka-success" />
+  <img src="https://img.shields.io/badge/HackerOne-Bug%20Bounty-494649" />
+</p>
+ 
+<table align="center">
+<tr>
+<td width="50%" align="left">
+ 
+- 🛡️ I'm an **AppSec Engineer & Bug Bounty Hunter**
+ 
+- 🐞 Credited with **CVE-2026-9556** & **CVE-2026-81182**
+ 
+- 🧑🎓 Studying **BSc (Hons) Cyber Security & Digital Forensics** at **Kingston University**
+ 
+- 💬 Ask me about **Web, API & Cloud Penetration Testing**
+ 
+- 🧩 Expertise: **RCE · SSRF · SQLi · Auth Bypass · IDOR**
+ 
+- ⚡ Fun fact: **Call me NightOwl009** 🦉
+ 
+</td>
+<td width="50%" align="center">
+ 
+<img alt="Coding" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="60%">
+ 
+</td>
+</tr>
+</table>
+ 
+<br>
+<h1 align="center">Proof 🏆</h1>
+<br>
+ 
 <div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b00,100:00ff41&height=220&section=header&text=Manisha%20Dilshan&fontSize=60&fontColor=00ff41&fontAlignY=38&desc=Application%20Security%20Engineer%20%E2%80%A2%20Bug%20Bounty%20Hunter&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=820&lines=%24+whoami;Manisha+Dilshan;AppSec+Engineer+%E2%80%A2+Cyber+Security+Researcher+%E2%80%A2+Bug+Bounty+Hunter" />
- 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://hackerone.com/YOUR_H1_USERNAME"><img src="https://img.shields.io/badge/HackerOne-494649?style=flat-square&logo=hackerone&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=NightOwl009&style=flat-square&color=00ff41&label=views"/>
- 
-</div>
- 
-<div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380"/>
-</div>
- 
-### 🏆 Proof
  
 | | |
 |:--|:--|
@@ -24,33 +57,66 @@
 | 🎓 **Education** | BSc (Hons) Cyber Security & Digital Forensics — Kingston University |
 | 📜 **Certs** | MCRTA · CNPen · CISSP · CCNA |
  
-### 🕰️ Timeline
+</div>
  
-```text
-2023 ●── Cyber Security Engineer ·············· Techzaz
-2025 ●── Freelance Researcher / Bug Bounty ···· HackerOne
-     ├── project: Application Security Eng. ·· C-Lento
-     └── project: Product Security Eng. ······ Techseya
- now ▶   still hunting 🦉
-```
+<br>
+<h1 align="center">Skills I have! 🤸♂</h1>
+<br>
  
-### 🧰 Arsenal
+|![](https://img.shields.io/badge/Web%20App%20Pentesting-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/API%20Security-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/Cloud%20Security-brightgreen?style=for-the-badge)|![](https://img.shields.io/badge/Mobile%20Security-brightgreen?style=for-the-badge)|
+|---|---|---|---|
+|![](https://img.shields.io/badge/Secure%20Code%20Review-red?style=for-the-badge)|![](https://img.shields.io/badge/Threat%20Modelling-red?style=for-the-badge)|![](https://img.shields.io/badge/SSDLC-red?style=for-the-badge)|![](https://img.shields.io/badge/Vuln%20Research-red?style=for-the-badge)|
+|![](https://img.shields.io/badge/OWASP%20Top%2010-blue?style=for-the-badge)|![](https://img.shields.io/badge/OWASP%20API%20Top%2010-blue?style=for-the-badge)|![](https://img.shields.io/badge/CVSS%20%7C%20CWE-blue?style=for-the-badge)|![](https://img.shields.io/badge/And%20More!-yellow?style=for-the-badge)|
  
-<img src="https://skillicons.dev/icons?i=python,bash,php,js,laravel,django,flask,linux,postman&theme=dark" />
+<br>
  
-`Burp Suite Pro` `Nuclei` `ffuf` `httpx` `katana` `subfinder` `amass` `sqlmap` `nmap`
-&nbsp;+ homemade: 🛰️ **recon-tool** · 💉 **sqli-finder** · 🔎 **dork-tool**
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="left">
  
+### 🛠 &nbsp;Tech Stack
+ 
+![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
+![Bash](https://img.shields.io/badge/-Bash-05122A?style=flat&logo=gnubash)&nbsp;
+![PHP](https://img.shields.io/badge/-PHP-05122A?style=flat&logo=php)&nbsp;
+![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
+![Laravel](https://img.shields.io/badge/-Laravel-05122A?style=flat&logo=laravel)&nbsp;
+![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django)&nbsp;
+![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;
+![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-05122A?style=flat&logo=kalilinux)&nbsp;
+![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
+![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)
+ 
+   </td>
+   <td width="50%" align="center">
+ 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightOwl009&layout=compact&theme=dark&bg_color=0A0A0A" alt="Top Languages"/>
+ 
+   </td>
+  </tr>
+</table>
+ 
+### Offensive Tools
+ 
+<p>
+  &emsp;<img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite_Pro-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
+  &emsp;<img alt="Nmap" src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnu&logoColor=white">
+  &emsp;<img alt="SQLMap" src="https://img.shields.io/badge/SQLMap-B22222?style=for-the-badge&logo=databricks&logoColor=white">
+  &emsp;<img alt="Nuclei" src="https://img.shields.io/badge/Nuclei-5C2D91?style=for-the-badge&logo=probot&logoColor=white">
+  &emsp;<img alt="ffuf" src="https://img.shields.io/badge/ffuf-222222?style=for-the-badge&logo=go&logoColor=00ADD8">
+  &emsp;<img alt="httpx" src="https://img.shields.io/badge/httpx-1E90FF?style=for-the-badge&logo=go&logoColor=white">
+  &emsp;<img alt="Subfinder" src="https://img.shields.io/badge/Subfinder-6A0DAD?style=for-the-badge&logo=go&logoColor=white">
+  &emsp;<img alt="Amass" src="https://img.shields.io/badge/Amass-2E8B57?style=for-the-badge&logo=owasp&logoColor=white">
+  &emsp;<img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
+  &emsp;<img alt="Hack The Box" src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black">
+  &emsp;<img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
+</p>
+ 
+<br>
 <div align="center">
+  <i>Follow Me Around :</i><br>
  
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=NightOwl009&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightOwl009&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9"/>
- 
-```diff
-+ All testing is ethical, authorised and responsibly disclosed
-+ Found a bug? Let's talk responsible disclosure 🤝
-```
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,100:0d1117&height=90&section=footer" width="100%"/>
- 
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://hackerone.com/YOUR_H1_USERNAME" target="_blank"><img src="https://img.shields.io/badge/HackerOne-494649.svg?&style=flat-square&logo=hackerone&logoColor=white" alt="HackerOne"></a>
+  <a href="https://github.com/NightOwl009" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?&style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </div>

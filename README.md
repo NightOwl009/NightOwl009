@@ -1,5 +1,5 @@
 <p align="center"><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="150px"></p>
-<h1 align="center">Hi 👋, I'm Manisha Dilshan [NightOwl009]</h1>
+<h1 align="center">Hi 👋, I'm Manisha Dilshan</h1>
 <h3 align="center">AppSec Engineer | Cyber Security Researcher | Bug Bounty Hunter</h3>
  
 <p align="center"><em>
@@ -30,7 +30,7 @@
  
 - 💬 Ask me about **Web, API & Cloud Penetration Testing**
  
-- 🧩 Expertise: **RCE · SSRF · SQLi · Auth Bypass · IDOR**
+- 🧩 Expertise: **Application Security ·Cloud Security · API Security · Network Security**
  
 - ⚡ Fun fact: **Call me NightOwl009** 🦉
  
@@ -53,8 +53,8 @@
 |:--|:--|
 | 🐞 **CVEs** | `CVE-2026-9556` · `CVE-2026-81182` |
 | 🏅 **Halls of Fame** | NASA · Sony · Grafana · WSO2 · Mondelēz · Raiffeisen · Cambridge · KU Leuven · Turku · Govt. of India · Govt. of Sri Lanka |
-| 🚩 **CTF** | Black Hat MEA **Finalist** · HTB Cyber Apocalypse — 🇱🇰 **1st in Sri Lanka** |
-| 🎓 **Education** | BSc (Hons) Cyber Security & Digital Forensics — Kingston University |
+| 🚩 **CTF** | Black Hat MEA **Finalist** · HTB Cyber Apocalypse - **1st in Sri Lanka** |
+| 🎓 **Education** | BSc (Hons) Cyber Security & Digital Forensics - Kingston University |
 | 📜 **Certs** | MCRTA · CNPen · CISSP · CCNA |
  
 </div>
@@ -116,7 +116,7 @@
 <div align="center">
   <i>Follow Me Around :</i><br>
  
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://hackerone.com/YOUR_H1_USERNAME" target="_blank"><img src="https://img.shields.io/badge/HackerOne-494649.svg?&style=flat-square&logo=hackerone&logoColor=white" alt="HackerOne"></a>
+  <a href="https://www.linkedin.com/in/manisha-dilshan-b08ba3215" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://hackerone.com/" target="_blank"><img src="https://img.shields.io/badge/HackerOne-494649.svg?&style=flat-square&logo=hackerone&logoColor=white" alt="HackerOne"></a>
   <a href="https://github.com/NightOwl009" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?&style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </div>

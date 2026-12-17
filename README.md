@@ -26,13 +26,13 @@
  
 - 🐞 Credited with **CVE-2026-9556** & **CVE-2026-81182**
  
-- 🧑🎓 Studying **BSc (Hons) Cyber Security & Digital Forensics** at **Kingston University**
+- 🎓 Studying **BSc (Hons) Cyber Security & Digital Forensics** at **Kingston University**
  
 - 💬 Ask me about **Web, API & Cloud Penetration Testing**
  
 - 🧩 Expertise: **Application Security ·Cloud Security · API Security · Network Security**
  
-- ⚡ Fun fact: **Call me NightOwl009** 🦉
+- ⚡ Fun fact: **Call me Night_Owl** 🦉
  
 </td>
 <td width="50%" align="center">
